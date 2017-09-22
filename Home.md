@@ -1,5 +1,6 @@
-Struktur
+[Struktur](https://github.com/drangur/ipen/wiki/Struktur)
 
-Literatur
+[Literatur](https://github.com/drangur/ipen/wiki/Literatur)
 
-Diverses
+[Diverses](https://github.com/drangur/ipen/wiki/Diverses)
+
