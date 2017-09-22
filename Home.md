@@ -1,0 +1,5 @@
+Struktur
+
+Literatur
+
+Diverses
