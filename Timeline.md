@@ -1,3 +1,14 @@
+* M1 - 16.10
+  * Konzept zur Erweiterung der OMNeT++/INET Umgebung für Kommunikationsnetzkonfiguration über OpenFlow”
+* M2 - 01.12.
+  * Beschreibung der OMNet++/INET Simulationsumgebung
+* M3 - 01.12.
+  * Vorgehensbeschreibung, Bewertungskriterien und Testfall-Definitionen zur Leitungsbewertung der gefundenen Lösung
+* M4 - 11.12.
+  * Ergebnisse der Leistungsbewertung der OMNeT++/INET Simulationsumgebung
+* M5 - 18.12.
+  * Abgabe der fertigen Arbeit
+
 Verantwortlichkeiten
 * Felix
   * SotA analysieren (M1)
