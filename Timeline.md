@@ -1,15 +1,15 @@
 Verantwortlichkeiten
 * Felix
-  * SotA analysieren
-  * Simulationsumgebung vorbereiten + beschreiben
-  * Lösung testen
-  * Test auswerten dokumentieren
+  * SotA analysieren (M1)
+  * Simulationsumgebung vorbereiten + beschreiben (M2)
+  * Lösung testen (M4)
+  * Tests auswerten dokumentieren (M4)
 * Milan
-  * Bewertungsmethodik festlegen
-  * Code-Dokumentation anfertigen
-  * Übergabe
-  * Dokumente abschließen
+  * Code-Dokumentation anfertigen (M2)
+  * Bewertungsmethodik festlegen (M3)
+  * Übergabe (M5)
+  * Dokumente abschließen (M5)
 * Andi
-  * Implementierung planen
-  * Lösung implementieren
+  * Implementierung planen (M1)
+  * Lösung implementieren (M2)
 
